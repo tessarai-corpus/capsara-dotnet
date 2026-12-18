@@ -1,0 +1,3145 @@
+{
+  "schema": "capsara-pq1-vectors/1",
+  "kind": "verify-capsa",
+  "suite": "CAPSARA-PQ1",
+  "spec": "spec/pq1/SPEC.md@4263d8454cc327a3f2ed40d18489cde5b65b4a16",
+  "generator": {
+    "name": "pq1-vector-generator",
+    "version": "1.0.0",
+    "runtime": "v24.23.0"
+  },
+  "uploadExpiresAt": "2027-01-31T00:00:00.000Z",
+  "vectors": [
+    {
+      "id": "V-capsa-001-party_FO6uGgNhCt7Hma6H05nIX",
+      "description": "The response of capsa-001 for party_FO6uGgNhCt7Hma6H05nIX verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_FO6uGgNhCt7Hma6H05nIX"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-001-party_Z4ijrA3JTtOClVqPiKzjL",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-002-party_FO6uGgNhCt7Hma6H05nIX",
+      "description": "The response of capsa-002 for party_FO6uGgNhCt7Hma6H05nIX verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-002",
+        "partyId": "party_FO6uGgNhCt7Hma6H05nIX"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_TiWOc4JL9kOGxSEWmQ3wtA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-002-party_7hF2Bt4_YwMCuzb6R-oNF",
+      "description": "The response of capsa-002 for party_7hF2Bt4_YwMCuzb6R-oNF verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-002",
+        "partyId": "party_7hF2Bt4_YwMCuzb6R-oNF"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_TiWOc4JL9kOGxSEWmQ3wtA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-003-party_FO6uGgNhCt7Hma6H05nIX",
+      "description": "The response of capsa-003 for party_FO6uGgNhCt7Hma6H05nIX verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-003",
+        "partyId": "party_FO6uGgNhCt7Hma6H05nIX"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_P5lSk308P6ATWgNkCpB3Dw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-004-party_FO6uGgNhCt7Hma6H05nIX",
+      "description": "The response of capsa-004 for party_FO6uGgNhCt7Hma6H05nIX verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-004",
+        "partyId": "party_FO6uGgNhCt7Hma6H05nIX"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_SVaXa1kWJZxSYF2_EjQ9Uw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-004-party_Z4ijrA3JTtOClVqPiKzjL",
+      "description": "The response of capsa-004 for party_Z4ijrA3JTtOClVqPiKzjL verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-004",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_SVaXa1kWJZxSYF2_EjQ9Uw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-004-party__F04YAimMu-ayIq0ASIvx",
+      "description": "The response of capsa-004 for party__F04YAimMu-ayIq0ASIvx verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-004",
+        "partyId": "party__F04YAimMu-ayIq0ASIvx"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_SVaXa1kWJZxSYF2_EjQ9Uw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-004-party_eKkwaWQJShN-8kWQKqoWb",
+      "description": "The response of capsa-004 for party_eKkwaWQJShN-8kWQKqoWb verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-004",
+        "partyId": "party_eKkwaWQJShN-8kWQKqoWb"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_SVaXa1kWJZxSYF2_EjQ9Uw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-capsa-004-party_7hF2Bt4_YwMCuzb6R-oNF",
+      "description": "The response of capsa-004 for party_7hF2Bt4_YwMCuzb6R-oNF verifies without a key.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-004",
+        "partyId": "party_7hF2Bt4_YwMCuzb6R-oNF"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_SVaXa1kWJZxSYF2_EjQ9Uw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-N01-sdk",
+      "description": "The capsa of N01-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N01-sdk"
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N02-sdk",
+      "description": "The capsa of N02-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N02-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_EfIsgT2Fah_Ir0m5vBTXbg"
+      }
+    },
+    {
+      "id": "V-N03-sdk",
+      "description": "The capsa of N03-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N03-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N04-sdk",
+      "description": "The capsa of N04-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N04-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N05-sdk",
+      "description": "The capsa of N05-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N05-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N06-sdk",
+      "description": "The capsa of N06-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N06-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N07-sdk",
+      "description": "The capsa of N07-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N07-sdk"
+      },
+      "expectedCode": "INVALID_KEM_CIPHERTEXT",
+      "expectedMessage": "Invalid KEM ciphertext: not a valid CAPSARA-PQ1 ciphertext.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N08-sdk",
+      "description": "The capsa of N08-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N08-sdk"
+      },
+      "expectedCode": "INVALID_KEM_CIPHERTEXT",
+      "expectedMessage": "Invalid KEM ciphertext: not a valid CAPSARA-PQ1 ciphertext.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N09-sdk",
+      "description": "The capsa of N09-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N09-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N102-2e53-sdk",
+      "description": "The capsa of N102-2e53-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N102-2e53-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N102-fraction-sdk",
+      "description": "The capsa of N102-fraction-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N102-fraction-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N102-zero-sdk",
+      "description": "The capsa of N102-zero-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N102-zero-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N103-sdk",
+      "description": "The capsa of N103-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N103-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N104-sdk",
+      "description": "The capsa of N104-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N104-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N105-sdk",
+      "description": "The capsa of N105-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N105-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N106-number-sdk",
+      "description": "The capsa of N106-number-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N106-number-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_s8RWn7pH_CoDPLuCjvHplA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N106-string-sdk",
+      "description": "The capsa of N106-string-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N106-string-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_s8RWn7pH_CoDPLuCjvHplA"
+      }
+    },
+    {
+      "id": "V-N107a-sdk",
+      "description": "The capsa of N107a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N107a-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a malformed mimetype.",
+      "expectedDetails": {
+        "capsaId": "capsa_5Z8bwo1_BwV137FULct-iA"
+      }
+    },
+    {
+      "id": "V-N107b-sdk",
+      "description": "The capsa of N107b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N107b-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: text is not well-formed Unicode.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N107c-sdk",
+      "description": "The capsa of N107c-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N107c-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: metadata.relatedPackages is malformed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N107d-sdk",
+      "description": "The capsa of N107d-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N107d-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a compressed file has no compressionAlgorithm or originalSize.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N108-suite-sdk",
+      "description": "The capsa of N108-suite-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N108-suite-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: version and suite must be strings.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N108-version-sdk",
+      "description": "The capsa of N108-version-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N108-version-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: version and suite must be strings.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N11-sdk",
+      "description": "The capsa of N11-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N11-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N112-accessControl-sdk",
+      "description": "The capsa of N112-accessControl-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N112-accessControl-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N112-metadata-sdk",
+      "description": "The capsa of N112-metadata-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N112-metadata-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N116-sdk",
+      "description": "The capsa of N116-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N116-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_JSg6SRBRa_l2bnZYNiMfcw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N119-sdk",
+      "description": "The capsa of N119-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N119-sdk"
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N12-sdk",
+      "description": "The capsa of N12-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N12-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N121-both-sdk",
+      "description": "The capsa of N121-both-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N121-both-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a malformed iv.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N121-file-sdk",
+      "description": "The capsa of N121-file-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N121-file-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a malformed iv.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N123-permissions-sdk",
+      "description": "The capsa of N123-permissions-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N123-permissions-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a keychain entry has malformed permissions.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N123-transform-sdk",
+      "description": "The capsa of N123-transform-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N123-transform-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a malformed transform.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N126-over-sdk",
+      "description": "The capsa of N126-over-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N126-over-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_yNM58ftCh-RLZPVHaqniHg"
+      }
+    },
+    {
+      "id": "V-N126-rounded-sdk",
+      "description": "The capsa of N126-rounded-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N126-rounded-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_yNM58ftCh-RLZPVHaqniHg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N127-commitment-sdk",
+      "description": "The capsa of N127-commitment-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N127-commitment-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keyCommitment must be 64 lowercase hex characters.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N127-fingerprint-sdk",
+      "description": "The capsa of N127-fingerprint-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N127-fingerprint-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a keychain entry has a malformed fingerprint.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N128-no-algorithm-sdk",
+      "description": "The capsa of N128-no-algorithm-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N128-no-algorithm-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a compressed file has no compressionAlgorithm or originalSize.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N128-stray-size-sdk",
+      "description": "The capsa of N128-stray-size-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N128-stray-size-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file that is not compressed has compression members.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N128-string-sdk",
+      "description": "The capsa of N128-string-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N128-string-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a compressed member that is not a boolean.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N129-sdk",
+      "description": "The capsa of N129-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N129-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: the creator party ID is malformed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N13-sdk",
+      "description": "The capsa of N13-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N13-sdk"
+      },
+      "expectedCode": "INVALID_ENCRYPTED_KEY",
+      "expectedMessage": "Invalid encrypted key: not a valid CAPSARA-PQ1 wrapped key.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N130-sdk",
+      "description": "The capsa of N130-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N130-sdk"
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N134-creator-sdk",
+      "description": "The capsa of N134-creator-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N134-creator-sdk"
+      },
+      "expectedCode": "FINGERPRINT_MISMATCH",
+      "expectedMessage": "Public key fingerprint does not match the public key.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N134-recipient-sdk",
+      "description": "The capsa of N134-recipient-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N134-recipient-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N135-creator-sdk",
+      "description": "The capsa of N135-creator-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N135-creator-sdk"
+      },
+      "expectedCode": "FINGERPRINT_MISMATCH",
+      "expectedMessage": "Public key fingerprint does not match the public key.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N135-ecdsa-sdk",
+      "description": "The capsa of N135-ecdsa-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N135-ecdsa-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N135-mldsa-sdk",
+      "description": "The capsa of N135-mldsa-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N135-mldsa-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N135-recipient-sdk",
+      "description": "The capsa of N135-recipient-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N135-recipient-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N136-number-sdk",
+      "description": "The capsa of N136-number-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N136-number-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N136-short-sdk",
+      "description": "The capsa of N136-short-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N136-short-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N136-uppercase-sdk",
+      "description": "The capsa of N136-uppercase-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N136-uppercase-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N137-ecdsa-sdk",
+      "description": "The capsa of N137-ecdsa-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N137-ecdsa-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N137-extra-sdk",
+      "description": "The capsa of N137-extra-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N137-extra-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N137-missing-sdk",
+      "description": "The capsa of N137-missing-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N137-missing-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N137-mldsa-sdk",
+      "description": "The capsa of N137-mldsa-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N137-mldsa-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N14-sdk",
+      "description": "The capsa of N14-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N14-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N141-bom-sdk",
+      "description": "The capsa of N141-bom-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N141-bom-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_wvt6uNbgPeXqUAQwzYsF5A",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N141-filename-sdk",
+      "description": "The capsa of N141-filename-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N141-filename-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_5Rs7Q7dmo5AIOhs3wu1Oog",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N141-subject-sdk",
+      "description": "The capsa of N141-subject-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N141-subject-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_b1KklOT_Q7eT50d7PRwnQw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N143-empty-sdk",
+      "description": "The capsa of N143-empty-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N143-empty-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_SeZYNLWJit9j1IKmfGWyVA"
+      }
+    },
+    {
+      "id": "V-N143-missing-sdk",
+      "description": "The capsa of N143-missing-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N143-missing-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_SeZYNLWJit9j1IKmfGWyVA"
+      }
+    },
+    {
+      "id": "V-N146-both-sdk",
+      "description": "The capsa of N146-both-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N146-both-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N146-instead-sdk",
+      "description": "The capsa of N146-instead-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N146-instead-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N147-sdk",
+      "description": "The capsa of N147-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N147-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N148-response-sdk",
+      "description": "The capsa of N148-response-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N148-response-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N149-response-sdk",
+      "description": "The capsa of N149-response-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N149-response-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N15-sdk",
+      "description": "The capsa of N15-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N15-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N150-response-sdk",
+      "description": "The capsa of N150-response-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N150-response-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N153-sdk",
+      "description": "The capsa of N153-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N153-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N154-64-sdk",
+      "description": "The capsa of N154-64-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N154-64-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N154-65-sdk",
+      "description": "The capsa of N154-65-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N154-65-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N155-sdk",
+      "description": "The capsa of N155-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N155-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N156-null-sdk",
+      "description": "The capsa of N156-null-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N156-null-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N156-string-sdk",
+      "description": "The capsa of N156-string-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N156-string-sdk"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N16-sdk",
+      "description": "The capsa of N16-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N16-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N160-response-sdk",
+      "description": "The capsa of N160-response-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N160-response-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: text is not well-formed Unicode.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N17-sdk",
+      "description": "The capsa of N17-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N17-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N171-eighth-sdk",
+      "description": "The capsa of N171-eighth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N171-eighth-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: file sizes must be integers from 1 to 9007199254740991 and their total must not exceed 9007199254740991.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N171-first-sdk",
+      "description": "The capsa of N171-first-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N171-first-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N171-second-sdk",
+      "description": "The capsa of N171-second-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N171-second-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N171-third-sdk",
+      "description": "The capsa of N171-third-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N171-third-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N172-fifth-sdk",
+      "description": "The capsa of N172-fifth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N172-fifth-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_sYWA7hclcSbNZx0Vip3EUg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N172-first-sdk",
+      "description": "The capsa of N172-first-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N172-first-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_dEuGXl0utrGNaLHqGfLxKw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N172-fourth-sdk",
+      "description": "The capsa of N172-fourth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N172-fourth-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_mp8U_8mjkSVlndm20epW1w",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N172-second-sdk",
+      "description": "The capsa of N172-second-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N172-second-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_ZN9Fp80hCw2AxBmnWym5kQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N172-third-sdk",
+      "description": "The capsa of N172-third-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N172-third-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_8hM8_-M4QOpq6IGnulTI9w",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N18-sdk",
+      "description": "The capsa of N18-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N18-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N185-fifth-sdk",
+      "description": "The capsa of N185-fifth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N185-fifth-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N185-first-sdk",
+      "description": "The capsa of N185-first-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N185-first-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N185-second-sdk",
+      "description": "The capsa of N185-second-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N185-second-sdk"
+      },
+      "expectedCode": "INVALID_RESPONSE",
+      "expectedMessage": "The capsa text is not one well-formed JSON value.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N186-fifth-sdk",
+      "description": "The capsa of N186-fifth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-fifth-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_JriR9IwQdX04uXAP6lrL1w",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N186-first-sdk",
+      "description": "The capsa of N186-first-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-first-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_ZoMcKpAqVAGoWTkPM8Jggg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N186-fourth-sdk",
+      "description": "The capsa of N186-fourth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-fourth-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_CEMfEvpLxEpWQO1usJ2tOg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N186-second-sdk",
+      "description": "The capsa of N186-second-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-second-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_PslskOE5Wgb53jhvvQzxmA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N186-sixth-sdk",
+      "description": "The capsa of N186-sixth-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-sixth-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_6k519zKtlPda-Ok2UKmp_g",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N186-third-sdk",
+      "description": "The capsa of N186-third-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N186-third-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_NB5Uu7jHZAtybv_AM08iOA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N18b-sdk",
+      "description": "The capsa of N18b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N18b-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N19-sdk",
+      "description": "The capsa of N19-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N19-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N199-sdk",
+      "description": "The capsa of N199-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N199-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N19b-sdk",
+      "description": "The capsa of N19b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N19b-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N20-sdk",
+      "description": "The capsa of N20-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N20-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N21-sdk",
+      "description": "The capsa of N21-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N21-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N22-sdk",
+      "description": "The capsa of N22-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N22-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_FjgGRR9OpM4ewKIg3S9OYg"
+      }
+    },
+    {
+      "id": "V-N23-sdk",
+      "description": "The capsa of N23-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N23-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_ENCODING",
+      "expectedMessage": "Signature encoding is invalid.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N30-sdk",
+      "description": "The capsa of N30-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N30-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_kfETCENKq9Z32jJtINb7IA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N31-sdk",
+      "description": "The capsa of N31-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N31-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_egnBODs8SbLWKV8mPuddjA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N33-sdk",
+      "description": "The capsa of N33-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N33-sdk"
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N37a-sdk",
+      "description": "The capsa of N37a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N37a-sdk"
+      },
+      "expectedCode": "INVALID_KEM_CIPHERTEXT",
+      "expectedMessage": "Invalid KEM ciphertext: not a valid CAPSARA-PQ1 ciphertext.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N37b-sdk",
+      "description": "The capsa of N37b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N37b-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_ENCODING",
+      "expectedMessage": "Signature encoding is invalid.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N38-sdk",
+      "description": "The capsa of N38-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N38-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N39-sdk",
+      "description": "The capsa of N39-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N39-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N40-sdk",
+      "description": "The capsa of N40-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N40-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N41-sdk",
+      "description": "The capsa of N41-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N41-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N42-15-sdk",
+      "description": "The capsa of N42-15-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N42-15-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid keychain entry: salt must be 16 bytes.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N42-17-sdk",
+      "description": "The capsa of N42-17-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N42-17-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid keychain entry: salt must be 16 bytes.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N43-sdk",
+      "description": "The capsa of N43-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N43-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N44-sdk",
+      "description": "The capsa of N44-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N44-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid keychain entry: permissions and actingFor must not contain duplicate values.",
+      "expectedDetails": {
+        "capsaId": "capsa_hA1Ba50CLY8Dar4ZconnUg"
+      }
+    },
+    {
+      "id": "V-N45-sdk",
+      "description": "The capsa of N45-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N45-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid keychain entry: permissions and actingFor must not contain duplicate values.",
+      "expectedDetails": {
+        "capsaId": "capsa_NR6s8OuEfnpcSRWZ-p-U1g"
+      }
+    },
+    {
+      "id": "V-N51-sdk",
+      "description": "The capsa of N51-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N51-sdk"
+      },
+      "expectedCode": "FINGERPRINT_MISMATCH",
+      "expectedMessage": "Public key fingerprint does not match the public key.",
+      "expectedDetails": {
+        "capsaId": "capsa_xKcvwBihHrX7zvf3OCPskw"
+      }
+    },
+    {
+      "id": "V-N52-sdk",
+      "description": "The capsa of N52-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N52-sdk"
+      },
+      "expectedCode": "SIGNATURE_KEY_MISSING",
+      "expectedMessage": "Capsa has no creator signing keys; its signatures cannot be verified.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N53-sdk",
+      "description": "The capsa of N53-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N53-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N54-sdk",
+      "description": "The capsa of N54-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N54-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N55-sdk",
+      "description": "The capsa of N55-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N55-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N56a-sdk",
+      "description": "The capsa of N56a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N56a-sdk"
+      },
+      "expectedCode": "INVALID_KEYCHAIN",
+      "expectedMessage": "Invalid keychain entry: encryptedKey and kemCiphertext must both be present or both be empty.",
+      "expectedDetails": {
+        "capsaId": "capsa_mRCLeBd4LdTHvgFLmGwcjw"
+      }
+    },
+    {
+      "id": "V-N56b-sdk",
+      "description": "The capsa of N56b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N56b-sdk"
+      },
+      "expectedCode": "INVALID_KEYCHAIN",
+      "expectedMessage": "Invalid keychain entry: encryptedKey and kemCiphertext must both be present or both be empty.",
+      "expectedDetails": {
+        "capsaId": "capsa_39D0C8obtha7wm_f30-VHA"
+      }
+    },
+    {
+      "id": "V-N57-sdk",
+      "description": "The capsa of N57-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N57-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a keychain entry has a malformed fingerprint.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N58-sdk",
+      "description": "The capsa of N58-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N58-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a keychain entry has malformed permissions.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N61-sdk",
+      "description": "The capsa of N61-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N61-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N62-sdk",
+      "description": "The capsa of N62-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N62-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N64-sdk",
+      "description": "The capsa of N64-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N64-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N65-sdk",
+      "description": "The capsa of N65-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N65-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N66-sdk",
+      "description": "The capsa of N66-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N66-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_6JtbUN4YsawflZcKfEIU5A"
+      }
+    },
+    {
+      "id": "V-N67-sdk",
+      "description": "The capsa of N67-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N67-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_FWVPUi5EXKR0xUCioAkgYg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N68-sdk",
+      "description": "The capsa of N68-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N68-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N69-63-sdk",
+      "description": "The capsa of N69-63-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N69-63-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keyCommitment must be 64 lowercase hex characters.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N69-upper-sdk",
+      "description": "The capsa of N69-upper-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N69-upper-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keyCommitment must be 64 lowercase hex characters.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N70a-sdk",
+      "description": "The capsa of N70a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N70a-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N70b-sdk",
+      "description": "The capsa of N70b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N70b-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N70c-sdk",
+      "description": "The capsa of N70c-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N70c-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N71-sdk",
+      "description": "The capsa of N71-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N71-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N72-sdk",
+      "description": "The capsa of N72-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N72-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N73-sdk",
+      "description": "The capsa of N73-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N73-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74a-sdk",
+      "description": "The capsa of N74a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74a-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74b-sdk",
+      "description": "The capsa of N74b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74b-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74c-sdk",
+      "description": "The capsa of N74c-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74c-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74d-sdk",
+      "description": "The capsa of N74d-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74d-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74e-sdk",
+      "description": "The capsa of N74e-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74e-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N74f-sdk",
+      "description": "The capsa of N74f-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N74f-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N75a-sdk",
+      "description": "The capsa of N75a-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N75a-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N75b-sdk",
+      "description": "The capsa of N75b-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N75b-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N77-sdk",
+      "description": "The capsa of N77-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N77-sdk"
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_gQ-iCALUrO9AjpijjCT_bg"
+      }
+    },
+    {
+      "id": "V-N80-sdk",
+      "description": "The capsa of N80-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N80-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_Q-lFg--UbSRQTINjjDR6zg",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N81-sdk",
+      "description": "The capsa of N81-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N81-sdk"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_q1dz1-mnl_qEqA0r6RIRPw",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_u82UoFOCWBWgtErGgJZw3",
+        "creatorKeyFingerprint": "bec988518a479d7391c6cbf8c03334c0b4a867d3e9a192ad924ac9ef3411c2b5"
+      }
+    },
+    {
+      "id": "V-N84-sdk",
+      "description": "The capsa of N84-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N84-sdk"
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid JSON: duplicate member name.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N85-sdk",
+      "description": "The capsa of N85-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N85-sdk"
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-N86-sdk",
+      "description": "The capsa of N86-sdk, verified without a key.",
+      "source": {
+        "file": "negative.json",
+        "id": "N86-sdk"
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    },
+    {
+      "id": "V-arg-01",
+      "description": "A capsa ID that is not one is refused before the capsa is read.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "requestedId": "capsa_short",
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa ID: expected \"capsa_\" followed by 22 URL-safe characters.",
+      "expectedDetails": null
+    },
+    {
+      "id": "V-arg-02",
+      "description": "Another well-formed capsa ID than the one the capsa states.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "requestedId": "capsa_AAAAAAAAAAAAAAAAAAAAAA",
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_AAAAAAAAAAAAAAAAAAAAAA"
+      }
+    },
+    {
+      "id": "V-pin-01",
+      "description": "The expected creator key is the creator's fingerprint.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f",
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-pin-02",
+      "description": "The expected creator key is another party's fingerprint.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": "ed15e9e8ee7b012e9632f5a34cbf71a5703533f1a94ecd454713ec70182317ff",
+      "expectedCode": "FINGERPRINT_MISMATCH",
+      "expectedReason": "CREATOR_KEY_NOT_EXPECTED",
+      "expectedMessage": "Public key fingerprint does not match the public key.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "reason": "CREATOR_KEY_NOT_EXPECTED",
+        "expected": "ed15e9e8ee7b012e9632f5a34cbf71a5703533f1a94ecd454713ec70182317ff",
+        "actual": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-pin-03",
+      "description": "The expected creator key is the creator's public key bundle.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": {
+        "suite": "CAPSARA-PQ1",
+        "mlKem1024PublicKey": "sfLDwbZR_GwLA7qudfvPdAyw1vgwGdcZlwiA63NKtzWm51ScPGs-9kKa4JbMAKiFAuGBYcyWasFutnmkhVYqf8bB6uAxdCIlbbCc7ac7KrpN-appV7mGSYtUhDnNL7vG-7S50gLG8rWQ0cdViPQRFYt--uwuDeuZ43O3i1wL65ZY7mcE8jI6v5bIPYnFJMKZfzc5ACeXK0yxQGIGMmW_vgO4AmmJhuvKKkSkWJgwCyOvm5MuVWjNF3RLD-g2rXIYIGOGz5O5nFjBfKKLK9u9lCbHt-k3q5IvsgaZ2xaZDPRd9YQmmYp_mmQuyHXIIuu1mZE9tFMddDhoJPJnmZWuy3KCv0h9VSYhw4Rpq_MWwZsv3vebRDFAUrQpt0XGnNq2P7s2rXeGTpiuowEIbnpWK6E5LVCcErOy_OZrWrVkTvQW36Y8EcCpX-MehxeoSCE_cXtmYjMWHrtYibgZ6CE34GIBOuDNO0aP9gGROMK7fJBbl4Nzy9ZWMJHDmXBDXHPMF7ySmUfBxGArglyoSiKrIEVgRWKOiHS9H8BJk0OVPZhvfEs_clYC0GMHGaprDBUwiRVUySev_eawMjs1m3aP8fENJOhy84arXBtfyntrqwdRtpzIedUX6kQGtYZkjXAUwLc9uFZE5Lc3wEfOvnwj12R6S0Ium8yFg2NYpiUwiel6sSgf6FQo1PYD4dnP_rs8_bMrT4SKm9iSS5S1uZOIP6OnPipoglAuKpqKYXlNNzhUGMsMehdSPlES55x5ZmJBE0J6JDCkouEbR-uM86urfYkEIYDJjRRC00mkQEghd8R4mKes32QiNIQEHmIJHtaarGXEPWw8Q2BPQUkjDdgv4SLIRTsqvwUSxwBgKVXML_yN0HqGE8mfNhzCM7QfZbXPk9plq5kMHqO7hISIU0CPb9yYhJR2PUFnqyp3q4a3t-KLPeRuLdFwrMA5y5JtSaGN2BnJINk85ZlKabQD_us-e5ulknrOKCpQShWmLvhle5tFz2ga51GirIyRvkh3QPJolhdlV5JUlLE937nITQrGOJxsGFttACpS7tN7kdmY9gHOWiAkY0l4CtpfoeIzPfqNi0iDn0ug9muUhLRJn1y-yautO-dulTKt-sc8eoqIIEyhvbl9UPmVbnvLJoojR1eC4VUsegoaJYq5EZyKPlQuZJZDQ6qjBoYAevN0QpyG_ARJs_NRWBBXnKRObPK6DBC96uGKNLB99daBNulZcghcG7aoHfTJq-p52ubCjbUg70LIu6UbZ0xVlGp3zOFqO7NFjnKwoIKzXuTALoCSfjQborlytpEl4-I8mguhYLg4qvoODCKZ1XWOrUAS6mUuouOMAnElNyN-KyOWpjGLH8g5H6cW-7d64hxJpuqV9OWKiyhb2pk7EbYdh8S55lYfHvd2gyouONSZWjs9sSkSsixOyhVMlpRBhTt4Y5h15OlOtfg0sYdnhJijqFCJAIEmycBA6arJULeP8DyR2zKzHPxog1aDsxwn1eJz0dViGUUP9bFVZOhQHYjJ3IhwGVKMAwNoZ_FWk4IPmwGi99giLoW9B3cPhQIFCKTAy2CZjWBTorChJ2YdjzY2x-hwUnWW4PGp-eShd3qdzdCy5LRS-fwj8ACWT6iXz2QcmeBDGYzNqeBRZwlcFSCnWLeH_KnLdobPq9BKJ4ixsLasmUTLQUw7ooOH57QQXJx1IRSei6RPxnJpI4mKD8h6vumLzBpAb3SmmywatpDM3UfPMvMxdzJ8OSoqpPwUbXE0rtlGC_gInHwWJRpbzpFx89GvPGAVlQpPNrMaWNcsGzNZZZU-pIbEjCa1lxcHUhstZYcu_eBHu5h2LUwSW6QQBUmJ26VTqYe-EZKiePnOwRSOdHmU6cCcoMtNNiZIlGx9j8WVAkmK-PBn7TCbEuafMmiIJKIEKnGnv8k_ZyirIUhWxSusfmINpIZ6uJY4icC_NvAgl_x1_uhXjGBYhhixmvybg4shqiZXrVamZluNZNekbXxAVOZodTCIMDfHeBQNRWFNErcr0HoNixlciEhN8yiGWycSMXJAgubEy6GyT5JlikmnxTY46RY9B_n5qHsdxL_fVA5IX6w",
+        "ecdhP384PublicKey": "BL3S7xTjbd4Uov276vZeNawT1HGVma0SMpL7xnmhAHZteE2Vf1sHiC1xMjn5rAGHa_hqO1tw5YX6b4H8JIjuAInIGjc_Z8A8J5QttYLYwFa8YFAJk5z6RVWYPmU7TlzcqA",
+        "mlDsa87PublicKey": "w5k7ogUaEPJemRhFJ6tiniJu5ddHtgUy2fQKt7lpVgwtvr_ZZhhySFCA_HVIqWotIgAxpIDQhqOslqDsBPFP-u0LsLRC49Qqewd2fVBMfiokONTnnwwZkNgClMm-Ci2eu1ek78kiZNHmCPqMOtw7FEbFgmfjeNIcq7hL2t88i4MMIhG7YYThfO1m_aYvcIcM44jsBGtW6B5lmH1OmhIAzQoYHX-jaD37QkRHGlRj04WvP8Trs-O--VS068xBRPfmJ_URG9SlTP67tie3zL2bvkNPHdIfwt5EtKc7_NF2UTIlyJoLwvmZGLDlafct4UAK4mmzy1FwTzDiNtGKjLhAnjQ1BbvAjV5AnhulSfCAq_Zgr_FtU_ULSft85Mf7GBI8O00AMmVolZiVlmEQNTH1kNojYWNFMtadg806SHgW5PKzxd7BEDdNx7Jul6HvMBnjQ9kHO1vLXvS9hGZUu2NlMIF3oy2qvHijzNFbTk0uNb6hWzbNFhb6Rm1Y0okAcYBbCTonTpEl3oMGAWMO3R13Xh8-QpAIVu8fusC9lN4s1W4RFHPYev2LfvxnVWqvIcUyvu7Jj-78lmVX3-KjjMbhUkqZgagaAxbmF2RCjUX5IXBk2in8kCCt00JSs5FWtb-AmGeMBLIR8PrVdYz1KdmDajZhjFqJ_i3yui-ZFb3_1l4fcoypfNCzAv4q_uCZT4VezYBxSEhB6h8hFnyh-s-oddljW2mSDbVbg-PwEc6CUMzv6u6BH8FQS07HjvcrKtz96d5Kxb-BTACTMVxmrRY2jo-9V11rxhcj4b3DL4Dr0VS77jHTcOpjM-lB3-IKXQ-_BRzj4I9p5r3lOP_yc3JiY8ph6uUQ_Xd7C1gagOIJKyLw6QAmIzdCNin9CygKn9_pWnPaKIQJlFY1zZU_e6btPgaBRhtze5pL14BL7aNygoKFcHFMi1Fy5uHamX8a8qP63lp2B53bL6AshVIAShMTq7ywSZRWeVX7BnVnjbN7kIwzWC6xKGIrKYAQmw_WNjZvGn9UA6mDjzMd6p9qH7CzWBp8bzGJzECt7SGhqRiKffT0pxQdUaTq6cT1aadYUYiRdXd2UzIluf_fFy65iltvWYtNpK4PPTy6kCwyj9Isbdgi0oVIqkoHxfic_jSmKYycR_1Hbya7jkDu5s5D-i-jHUXwQDesSrFZx02Yhk69NqQKlJ1ELt-kxEzxpUNWueNGHh_Yq4bnI-dHAVW9CvxCftszL98xQiml3pGxhSZlvQsv-cuTBQJa-5gzrzqwJkvqTsjgb9eqwobUdJIchpmckquqVZayfwc8PGGciOFwhvboCmN6NLpD5JCuvd6w43rkX-YvTxGiOSZdY5bm4-KT-_dpVG82Kx5sTGub6T2H1OD1OIcbwu-K1Eg18-tEf5ka5BdbiYnGl4DIaOgDy3iZiaphMqCaIkFQNQOd1jA4ym3rUAzxidU81u9017zsc-SSrNOPG7UU4VdXFA28q3uR-phg7oXXAnvKqx7ktuK9oZNSuScyQtNN4oKBFcjM98taxlQvGTBCiSqMYkDU8tO4Mj4h5u92DmZuNWl_EkaV14BNPKHLDUYtrOay1IubOQPWtpnRPNqCBOsjkXpTfqRt41VlPseViWs1BQZZyFXlQMZbi2CBeLwetxKx9PnfD57_Di2mjsaKQKq8KY3yz6KI6G7wiXjIEQFGIFmskk-fQkw7OHVxDuUCerU7Fo5BJcaHHbqfmtHcLzwI-xPhxbNdFJKam6fbi-rrxhQnV13VL3flisyNX3kD6IwcnDCuzTdMNxsZLK3kcxDqPP9bxxnyIDP-IpGpsGIW8ZglNJcoxT1UcQYn35GDBB368AYQC52mcni9O2ScL3pfNn_k1rPDAVkl_uKwN2Ax525FJTrW4gVaB93QZX1LsbiOwUH8P75xPd_Nc2dUvlvLsVAl5l9x_FZpHwMdGk-oz0H1okBeFzKonbl-htX4KFkaHL2rhrPTnhp04YGc9wb1TkafxokGy78o9CBmBUu-y10x43wf7llslPAiQAYXXIkeiZIjFJ4rh1AzPWIkEVeNm8FSudErc7KdT9fZFr1yxWdp7F8j5T3ZykOFZUMOINbpi0gzW8hsjfqPbFOsU3L0iqp5oXfKJwzM43flxwa12n0Plq-rDAW5A1aRbGuoZb-tVEb6gF61Mej4aQdGZ1aLpTifbjFp0YNFFQjdbcgdOug2HAyQhLi6r4kdOFrgpEF7h42O5vdjZ1I7fdqhZMwop9o2nGuKmQlKyrhuMBdq0SWyo3miatUnmVvfaeqIdYgMfKrUi6XNNpLaWwRuqMj9SSRkcNQuJYmLw3LQOoaw-MhSfOHTfuR5sNx7Z6-Fdr6ndl9_uFFbC1Al6sXjxx-nlNGWJdu8pWq0d2IQoiadr8MoCRuYLQsnZ_-6L-3Hz0F6jXC4ORJF8sMe2OTUBkczmCafAWDlGwhdlA8Wfw-Wc2MZBse4gTUfitHqPISv7BHEdk-mmja8lqwUCobREiZIc_WDYLt5RdQIPBIjTwM8Oe6D-FyZvF0Sz3Z68mE52UpOrVjqnjTI7lFPTJoeUJ20_vIMNCmvFZ1p3zDGinjhFNOj7H3LeOxMrzxLhQRPbuKYP5paYvGKr4Z1QX-WCKWTK0GSbVVDgqrq9VAuuJVYx2fA26_UgFGGbxhPwIMkFo4NHqBNGd_XFXApeQo3HefnH6mcM0U5FYKjEz0NddJPnzj7sXzer-gUOF4taEywXoUeHYtXKRME5q6BzjhZmhtL4UBYD4alrZ-Yqcs6PEwlwMkaNyrAFP_TXnuAWNougGXn6s3QGmegQU8pGRBvcE5fYMrWjxoSbShIcdw4cSn-LRvHXA201xE_0kitrwVnb2Zn2I2YXE5QlxeAXXGm86MK-75CLnUAIAoCsVmv9XopzJuTru1JolrtstzpMFuJwi8SpPTj4ZPwEYpAeN2HBvznwIM0iX0Et1WPK1K5eBUj-sjFEuZ7Kko86T92J1hNSxn7C_j17HuKWLV0DuSMklqiG2L5HSbfkZd4-cQWLVYhNxdVlgsn5fINhpqBXlcgDmxkegWXZSMrMXY9ptOxb056mZR27Kf5Fxs9BTdCRO37D1cm8mGb4g7bSq2HZ7M9XCeq_arQ9Li_iKtCy1YMg0YzdG7aXdo3H3GgNGjyifaudj-3PB134RMfzNtHtl5myXkbBrhFDAo52CsyDbB3vUaWCovEKXqhPd_WK8oDliqWXazF2yDIR42k3ZMn5fvqv8DuE5A1H5z7OJaI8u1AKyL6Cw8ra9GDUqaAcQzZSjNwPBYVQvP6Ee8RJMqEIO0qOtFGS5nYNujwyBmV3wU-Iyja3TUvwLJZI4tX7Mfi6yGJJWzrA3rMPookH_qjDC-9BjN80cjBzJ9E9j1fxc7IXb40bsJRNFXQxJewrFQF-_O3y1er9U0X5q4xiN-el2c6zdjFrT7kIsKi",
+        "ecdsaP384PublicKey": "BOhfrEu7-4OG12YxHaOS2ggrsMuRhIEwv6nB8N6fjKhazFf3ETbR5LKUEsEHY8mPzvO_ZqyL4s2nv3J1628HDL3QVLBYrD1jEzbFMYQIFDutDQGLTqJhN0bLEii5PzNHtQ"
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-pin-04",
+      "description": "The expected creator key is another party's public key bundle.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": {
+        "suite": "CAPSARA-PQ1",
+        "mlKem1024PublicKey": "_EtKymhfnfhFfay0gSS1zGnEQMYcMvphivqGr7K7eqZT0nxL1OV_4ftNKDh9tvLL4oUDZ5Qnr_KyhpFeo7K3hSc84aZhp3ov_se5L5dh8dYYZDiKS4x67hPEA2MVG1piGTq3oTNlmYUp7zUQwuKkRwkrXnot9mQQrfp9vmFEYgVDeqxNBYNczBcua6xtLXhMmFE707RYj1HNbgzCnTAHZbJxIBR-XbMfbgaHQ6o1WfI8uZvCZwOKufuOIbMVAQSA97w3rElI6-t-C8sCwWNUh2JQRgdfAkEYLnZcz4YTE1t3MwFLOEU_ESCgKye_pOud2xIrXWAK_7gCrmlJ47tLNYZ6qJIel6omaQErdmeuC4YI4rCcanayXvC4cqJhXuYMBKsopfZ816ABv9uSXqOgsfOBJPSj2JifulBGOLomh_QnYymsWTJ_k2VRzoS_D0aOHQoS05YJbNyGrpQR9fWC5nUtH9d3FclO_jFDhVy4VjsAJVkNxeOhyJdeloTNCfTLhWWTfzthJwObnKZYKuxicoEo26XGGFBd7Eoc-JxzpBgvHMut3Vo6AYyMntdNd6eLUyNNYCWmaPyjg7Orx3NiDFAaKbKdCAPOBgB1prpYGuQ6BDSr_3ZKNTa9tnoouyJVlCxaWRlWaJvJeQpD4zmQwlafO7DHG1ERfFN66BMPD2ij7CTD4-JKCzkG7CtArsJjVOunOWOSollXQbtxolycztXBzuLMd_eOlMetoPm0gXE2mRN7YBROHbdX0oPM1JWZkNCmuTKezusAqmSvdLUuKcvFNnQfOcQ8PmGl3Px1-NfK-1EeEkYouTuRVBVwCpRI3ul-a9mzbaGfSeZzMrY-pZN1VAS1oefIQxU7SpeNPRw13eceIrXDFSkzUDiJtFZRv0EarmoO8YOyTNhXWeWjFaEqpfAUR1VhIgcyieGjy7pj4rg-rCdDojuuY_c3aZqb0vccEaGAfttztvhXOzPEIDgZQ8SkSgENJ0xzYIIsRqOYqgoTCnytNrW_5GMyBGNb0_zPvPa4qVGgh6OmA2UgFZszfFmhnLgAB-A8yxlkkdaqsLi00tqsagbNu0nN7cs9MdNzQoqO9OALbJYC8lMKrPS96vk9BLktSiqDLWQHHiiR-FOrJlcNFXpUiUKPKIWVcgtD6Eank2xFnkom1exuPNOlCqRmWoo8bIx18VrNm1K53eJXYyeYNvOcaPdaMzpOXTStb2eTGEudwPq92VJvi1AHEzGjxMuVnUUJ29NcR9WdgxmSJRMEKRB0ghi6IsEiMWg4JnBUKZuUr6hsC1eODZNsE_mH2pQfLSABtmzH_trNNECkvikQqjIT5uMTdis4hBQvojSm9JOiAxuC1ls68NgNahWUpknGRxhSZuJxExG2I7qc9GxFlEw25xyEefJXuaWy8Eu-9uk3f6FsFTuHffqoGTtlB6JF2AcZ8rNcPufEEettjRYwcskE6JEXSiWxH8sjmekWFPGpAyMgHWSwnfRu_mFptrwsH_OkgAi1PHNy9NshZsVXBBwHPcuyM1HBkIhtCziQr1cEdqJw9zU12eYWAIJ_kjIrp7F5wjyInHNpPrtD6SAKkEbMd3CnxICAnxOJIQY-UEhLyJATcPCCyfF_p-VjGTtzcEKY_wu8gnys0nXD9_e3HMqvwIaGlhhzsAVo-6YPotk3y6gBeAhWkcKfnUtfk7iq5JZL0Jsn5HwCSGgrExAcGYEa-AF77OQB4RCF9_DBbiZKsZoLFIFsM9VEmLxkd1B-IbJ8XTI5kMuUyOKBp2ugx5IA5Mhnz9kqQIyVUGh8_DgGhANs0eK-hRrFOWJxNHGg8DC3jXFotHCAn_ACFIlen6t_8Wkf6QjQieIKPDgiyswtDHpVbAo1dWHLU3YWupNazKYaKqoItwOezoMaX-RqHJwmKPKRWWCpT3yGm_FC8Nkrb3NfJ7M1diQcPOFucUUk0NcZaKEtFqCC6LVoxyezjlgIwKtwNJRVuaa4SzFxCwRtCuwHtUQ5yyQQZvU9L4edqcOnL2a9lrcfL3yB1XlaQ2MUhSDBr1q5qNsYxZepopoFCShlvjqTKbpI-1IdueQzGnFMODckx_E",
+        "ecdhP384PublicKey": "BM-flGxmPLscFzHD6p8zdC5nhcT1PQp-FKykntzO525t2DpKGatF50jc0spO63031TyGUuOI7jMBkdQ7uFitek22G5yu4hbjybezqEO9e0GL7LzawcmR6jkcTBLDWy7sMQ",
+        "mlDsa87PublicKey": "QFxEnBwFhI7evUe2J4tj84alEqAfsTX4XDb1Ku4mU3b35R46_m7KEzpU_FMrJ3IjgtmYb3P4IJogMOAZnVHzi0F40Le_pKW-mvA32P0AHEgvp-ra0T8aQWL3X6jf1sDSAyjBRTqX-b-bdSP8b5rB8MoJJzA0NEW1pXPomA5LgTJau-xtZGJkWjhnkvuBERiIjCgbLKJx7jJ_GzAX121AEngOpPKH-AQF52EcSzrGXVBKGOWqhNbT_H7CXcZAdGSbm2ViHRe8DuxPH1Lgd4amlbBa5_86qGM_Jd0-q7LpiisOAVc4cY1mI1j-aRn_zCFxxIUuvyRxEjcc9tuaVE8YhwDpyRGMOV7yk6fF7q_6dWYgYRuBEmTPl3ZHOOje3GvyfRyj0pDbmv1sZYaUW_OoYfx6nWPVTLevYJ7_2qmc_T5GAreLkvzLHoCuEOvzRsENHn231QAzqzuzzZ2HQPwHb5zGbHCfxhS1sF4PoAYkCl7Ti9mz2FS4X3jk6cqWIkpzUNqixxINk5PGmVLueAyuh7whxDWLlQN_C_WseVEGVDS6tylbkqFGfTRwFxI7PIW_LrXKjpnwsaoPw79BsLirqtn5k6F3SgBK4wyJCJfpPuKCTMlloehORuAsEamiMkoRm7hQfcZigRboZ7fPPfxU0ilakOZHQbaimMGbnJjAOzZRUsW4AM79BA08azenG09ER4QxQKcsIFH5nwoITfOcLfj4a-eymZNNwLexEnoyvmABSpeqi0PpkC0SjS9h5DcNjpm0maHT9q8NDMSFA1yzUmMj0oHtEXQ4THHBkSRn5CRvShTKzHSPcgpZw9HL0Zw3tpuf5nZDHsk9Nh-wEV6PhSQDPrtinxdJZj60uvqs4TIBM2xO7EJIcfbRhQ80EK5yREV-1vE6nYYg798VEhjc7kLx5EtbKOHvJwPvhruWk-oNS9D1mDCUVRzTLTqsSETl_iDGUtj7t5hV8wPjNROvg9JQWFIScrxkQLwjW2OcQk8gAY-HgF2FagcGjrYXrjHM5eu-nIWrOjpm99n1gZ2axiiHlR7DGxjCfW8Kaf9jk55hF4WDoEzUOtM42nMhSDQWt1vSnhCo_-ObwqLbsOLhpFUf1nWO9OH_2uBqQNI4acCZ7NkGd9IXAv5T3dMS6Ec4AkSTWniiQqem0ULVvptuh562-_kxJJpN73eHsXGS-ZKSSryCZIryKM2Y0084kP1FRIIeENsNG-uuNuIn0I41nMm-8ferBc04jSv_NW-fAlO9T-YOy57Vi3w1jJWD3RvDZsulphhJ-gqhDR1ssTmuVI85AIVtTM3qNqt8tF1izPLhzpYUrVFrlnimwJJpGIOvlS1Tv98MvyS7nr1DhFX52jRtASm8S6e4hJH3UC7EM4VqD3Iaaoz6pQfRNJvUHFiIH6mvjulw4ENALNdzC2jf04nuLTQ_IeY3XUdDXiPVb6qYvCHlQrEQNCLo3hb1QXklH-zCa9mT_LcbbT1NYES8CPLJh9ztsFBVZUNYPVJk1sTO9UUJpiJVnUzPfJlRLQv5mVibORn0vMW5v414uy6fzEjMpTlRkYgbh3J9A-3t7XEfV1S6UqvmVn4N4z6rZroah44QW6z2Pmy4nKYLmAcUNQ3BrRsyXUtaPLSVjDFF0ewQAfE1rLn5J0yVQWjcAo7Lsq8YEamVL9VWq25_CwSoTth7npEYnbtIw5r4S-dax1VKwNFGTL65QCul9UqEGLw2aC5mzsdSmDX7pzrQamKVw1uID8i5zUH4MSMdYqUcRoiot_5e6k4quATDjAGj6_oz8MkZPGqMNw4vp17dDvM5i26xlMxHj8qO60d5M8ucuM2HpojEorNJ_VN1F0NvmGFbtl5OD4Uq4-4vl31-O-TuqoI8IX0QWSiAuPADpViU0eY3YVBt592WkJCGiymvYeflRzT-RrOpP8ieKOvjytk_pORuFt9LMdxwJqrTBUf8F-X3gGbmfUJJ4dkfO5lFPzHcZdRrdNNfFXf1TLtMvYfvjDBmh_8F8nPIs5DVWBP-YrzBABI_cmSFdd2dQ8lZUFDlkvEX9QcQfohuUGgAqchK8gAnFtOxp06zWygkL83dqIRUqH6fhceJTTlQRy34k7RJbVWpiaTIFSDmOYlci-Pt1JyBmxufCG4Tycu-PA3kOex38FsTAZ7P9oKvaoJDX5hNtvWE6y7GwREHhxtaSc7Xr3xsDIbkBofyufeiRR_vHygeoLVLmPiXVFrW9VgWDfolLHiMSMCIPo-Q7AbN7-rdkt4kS2W4_lgQZFKQjKaVRVfjip7SURWhOiM0VUfJSivzngc3hvV7cr2RxYnWJa-fIjnhxGNgfdo1nhDmKCqxrDcYwJliB19pM6d0HvGLJbRXJpQuiMOu6GnKTacoQ3hOOGfxqc0DcIfHuX6l4HkNjsrcr8DTN3HQrxi0ONPiqKT5NqupqWSdu_HtbNAmIv6V6nWoMtaM6ENOLNxWM75xg_NTiWDSSw6HJr9fLYDElvgyMFrhr7rzfG3wuM4fzAhngvZ-drbP4OYIgfHSVTtA-ngp-aYvR3TFq-hokTeCjlD_MZJ4PVEe0afnKwK8kphfVR5_KkNqGJFgqePHegj_XVl1a5UYNdhbuXEzCkFWNjE8n6VC9u1a6TDabniUEtrVTm4ppsG-EN1cJlEaDkeaFCbMpNS2iXW2n97tL8WbXFw4gI43YFuBQEEh3OUVeN4GndpveKofnNcDgTpDyk68Pd-Cgn5L1aHk5VdOPBSdw0w1f0zPzPB85VUWf9R9xmLNLgPwjmSHqdfKeSJ8EnlWkv7CGp8mel_bEH5T9AlO2oc-Kc2klvhdH7MC9GKL0IBeu-0eMnkZv6NT3kxgyyieS50eWto_s2CKXniD1wx7v27k9suOsCZ3642947yfGpe0_eU8U8Z7CkKTrWpjGvCj5rPxVOJZKXloGpzg1k1Z2C2ue3zV2hbQUZ2XJwLajGprQeg_4DBkQdoI9G4UZwn8V8WCVgWGCMhjt8Vy-9zFjygCTAzwwVVFCXilAWdY_p2QJoUjTAyQjkQJ-0vYUTfaz1zX9I9NGhqqEBUtWJ2JwJ8cfGJ0sNWR4Lft8W16kGjzVN4Auo8_Akn_E1ooXKo5xxUT3F5skjrAvu2yKOY62AMLEHk_Nuqlo4EjVZMh3ShEXfFOvUi-wcGKtRxb7HxJCW-UbB7yNoYsbwNdFl6ddgnl2RmEe1ckEjXB7ly4wkUzkFlpzPWksi9NyLE6NMeS5eUSYFqUdXZ5tlTZ6KUppNuNHupoJkeK87A4wK1YLP-ztkzADnJKNnPyN8EfH7Zpr9M6NsIF69YdqHb5qCLKtFbj2JyzHgZiJnBi9QHlmFRV7HWIy0Hl-3f9qXLEFfKcOq-BG-79lXyOs4yDnQJt6WCbBi8TepcucHrpYcQUe5TUGeMNpdg4CUw7iirU-OtxXmK90TdJBecQrQK38ygY3CXy",
+        "ecdsaP384PublicKey": "BNnMUhT4tPFiJ0Kss750pabyAYAzvj2NU3ss9SIe4EtxylZ_J0ee6IJxpC_XQnDPjysaWZbvY3Rh7aKIkBgs_Ro1vbgeSAuv6SsKwco9JOlfcGZpv9-0089_6zvG1XeVkg"
+      },
+      "expectedCode": "FINGERPRINT_MISMATCH",
+      "expectedReason": "CREATOR_KEY_NOT_EXPECTED",
+      "expectedMessage": "Public key fingerprint does not match the public key.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "reason": "CREATOR_KEY_NOT_EXPECTED",
+        "expected": "ed15e9e8ee7b012e9632f5a34cbf71a5703533f1a94ecd454713ec70182317ff",
+        "actual": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-pin-05",
+      "description": "The expected creator key is a public key bundle that is not valid (the bundle of N26).",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": {
+        "suite": "CAPSARA-PQ1",
+        "mlKem1024PublicKey": "ZJos-Cin36Vpo2waLbSVKoyLfNiQY6aaPfPJMAJNrpEq6LgveWEKbey9THt0q6qMCQWhneBPwljM2XIA_SHEO0DEoqYbjld9lSN_vPdjHEV-jdCaUKMcXaavhEeREMqSxci_xlhYzaGgo_hl8rpMxiBuv1UNrLsAQbwY0Kq7_3K8XuktVQmjbioUvfgtY_SCPDV3olsWuYclPzcRzqFoMahkUEtJ1IQGCddP_Itr6AaI_zQ3KFSo1bMBhiRfizUX2jdvJPoI5vddrFZuS9fIIHu7l2Q_0SXLx6gPd4aEeutEDiC9BGYDG4IkPxI5RJtEpXYILpFf6TXN29k0iuBWUgleTKZLxHk3keofN0GaSMaus_qfVqarlLkMUBKZSnSpzEyvL_aVucJu1BFKeyRUQfQ6GvlkYrfH0_dIAYkw-sdFiYEB3vBmguoHBGRWHhONUCiGV_JnMGZdbLiJM8RxLKMsOHgsGNRvIrug_PXIyZOGRXMkb3sr1chZYwxXwysfuMNeTnlRlnkHWhKP7YZaWPhJHEFrT8cax_RgjjesUmF61EoNdQTKtZCwvFuLUgF54oTPCdSitggX8Iqvenpi4zEvDfJOxDa2RtpEGTgGcvm8rZiEidG8V2aabrGR3UsoWsJZ9NBILjR0U9RdKBCGaZB8YruSlhtW_LZNYBd_GwguALNNLTN4pfRAist0YlEZd4Yljve_MEfI42i_T0RSjWoGL9vLDbVjtEge1QY5CgkOA4hft3yHWPw_4zVYwswHMhW4qmN2GmpwmMq2XpEpllpRl5GWWreqRGtPA_BpY8a5kHpYQPOdBcgBfYpONvESl7xsdxF4hVBiUvAYwxADE-IRoJRVHUSHyAx0HRCEuZAWhaMpbgnKsmwUb1SBc1umvqdJNbTAbEIgFLNXg3OQm-qhxYM7KGNagdZnXkgyjEwFuyRGnzmosOIdphM070AaI3DEwSXINVEB0wSBZBY_R9tWP_aiv8oF4kELSAIq4DE_11pFgVllM5I5ARdzGqCkm0MhqGsRnmkUcYo5Ihw7d5WXw4iNffmV00MhGCjLZiU5JBAk5vlO9HJMNyF0GQMIm6vNjKl37ilJb6KjFaRvGdWZjrzHwoKaczSQxGXDPGWfEXstWBJqvSmKU6FjNit_39qTLfBjtZJ0hmtPpoClIxKFrOUH3aLIY3GNuJI2QBmVgfQCqeOze4OXJ0IcbxkoT3RZgoe-7UuMWkdzQSsTehEEvhjEQsy4fFVwjguWoQU7nXewNLJccZMsIcRJbrqHXNei6nqeb7stq2pYawsxF8US0cYXVsM-__rEt_NuLzu015BR0osLptBPPVgDICymk2TIEkqXvVFeUrIVkEXJuJW-F_GEz5ciSjKaQbNb5iLKt7VEbrsIAFnMg_ihxRsrmtHProQ4wIu0blmmFTFPjZoIlIxbbOrHbQdCHXyRJFzB70Uf8LtRoGI5uNobqGqhQIi4R5hYbMCk6ymQqCczNjg00KImtWkqxIvLrLcEsXVZa8jHpat5fomkttQ5WXy5LNB1G_bNO7nCP3guXcPJ4gQzkBptueEIUthi95E2CfNokxheTrOfZKK2CqgOtUNkOlzDqPtMJZZvJqLNvMyXaJyXtJxYLwU0U4FOeLRhykqYDejIYReMx_CSGVd-rTljEfWrwbSARVqJ9QfKr4hlMeef9cKU50x0YUUaUrsNTgvDqhq09GhQbraLf4SYljw6tnVr3Du3FJsWK-Mm2RVs52SAnyHAFAJrLTiMaksOeJizTZrEvIGtANkjl1sbUIBeRWqbYaXHmJTD7YWspqhWBNcdclqVndihaKoEpYnOw5Wb8QBvQAx5W8EW7fRgWANA22RUjees2YoM-tjNsUw9CLxAl1IRjJxt1MXKRyUJCDdzWvpzcjm6WNgSp6YEptlUjGJx9oYWX5RZTGgvexdQWgu4fDM0fPqsqZoyz9NcbFm0Y-YkKeAu0HqTA5hkYYFatxakygpCCwUdloVGtpLBlkKlr_FIZyccLYEar0sjIwmlnzxJwOLN5Fss53ExvWXDxE9Nb_pQ6G9jsuwp2M6T7dW8qFvLHmB6uHJ-yXoclgk",
+        "ecdhP384PublicKey": "BMAaLqvfuZoTipR4l5aLgEqVewLBrrMozR9eMaw_0-DnqaPmlpH1E8UDWWvqWtWt0lv1O8YAEQIOQs_zKjThoqHfg9axDaSuXJb25JQcfdvNKv7aoGAq11E0DxxuKfbMmw",
+        "mlDsa87PublicKey": "x6rYtMylrxoOH4rN9LUrrkj7Hx3wMErP5EJnplFhxu3g6Lpv54EMbtBbMO4efsPQ1H2ty1hf03Ai-qPW6TfA6tHIgaMtZz7PtZHluP9YB9WevKv8dDohprYY0Du4tFSNChTYmgKzA6XGimjc9SwlZPS4KYFp7hshESNWqS9kq6oz1tZUxO_GZK1HDc51xRRDEhAZKVJCnDnNsuWoHYcIQAH8LRgwC7LOYqxyUbFqh86c8KlsolafGEnNGbCsPlYJ0tk4BPb0m88LJdgLSvRWx98oFAfWZLoYNDw_oe2-URHlH_23GuBzjdAog3xnypyX0OG5d9BtYXcvPai_0sryEXCLNFy4CcvnmF1lRlsk44JNR2NF8ANbEeXNGiAgTGgYM5klcctkgkCEYsJVCg45nTr2ONlPlNqqwBfzDV1xUfvQM-vMWTRZa-RGb0Nuy8cNu6cNtl_2B-6h3SBLXF4uOyu6oMmgXEzQQEQcNOprI6MrAKjAstolBJ9vs4ogpkIVFpYeejD2dtAqamMPAWhoQLM7SYHfcih0sMCPcx4YZcU0NEkS0p16F05qqADjchSgouhFTAJEwllWHZaiPQArOewjuqUliBI2d5a5-SpAx2a6bZEd2Q_Xuct4XgeouJUDf0C4V2_auqtgjQWme-x1_JR0jOO6JJJwW3ioDYBeSdJT5ZcwIU5pV60pOcmR1fSCBgxeRaUOqDoEDXq9mvwDBLKy3YUPXyCbI-3hEgGht7FcbfgYm4mEPMGTK4guqUZpOJb6TzIv11Jz4tFQAAMU88ZLvoWxkXIdQTfRo_AbTneBdclwdT4TkQj9K2mX8Mm9RQ62_BWVbO4Eo0__Nv6Kp1WAFKI36Qh38TmWSY0HS4oJAyqvnyxdZu9bc9sPGRHcZQrBwb4KUvELIt67o4c96dt79GdeLklKsEbB_7zoPTBzknXRgMOS3v5iPXhwlNouYDp919TZFXn54L-NAAf5MDMNvrfdyt6u5W4c8mI3tsRz1X0tFj9qjE46T4c0Qlme6TKfVXmT8CSC6xntkLbXJu2s6G0G2IrR2wL8KX8taBabreKqQUzpjNqUWvL3U6OsWhnTW5DyUS99kMSrKHVqe_RnC7mLAkhlLyZEwrwJD3PU-xCGn5mQP-sCzd77H-0k88RC2L_za1g4QUF7MnRHxKuGDOX8sQpZ6JIJffb99RrjcnAYeMGMGuGg_nXjPKP1DwsEzi2qVYYROi6tZDbBpgd49NLLcbSa_xcFyhn7TSAlzJyMaF5ecUYrI3Om5c9uvThSRttjV6suxribBEj9wgA-bvpNpbYjX1BcLOsKOMtaFyJ-Cd1hbyl3Oo3Ad3Nd3h2KAgUChrwZS4RFZ9wiSNc2HnUJVs2PIf0nCPXO5j3yz12ahgBal7jDlnRBndJU7kav9NWke-ptHFyag9tM8dO1oWM2CbHyfoJtcHV40PffQRorvVOfWvgbuas2tdAQ5ZXZbyDMFxH1vXOS8ZO5Y0UPC2PO8gynG3Whmdxmsx7b2YHll7HXrBUCOvxrhFKVxBJZKXzKL8CiaTT-zlIYEVmlPD-PG45sbnSNweS4i-9Lmbc0WtrTzs1qPZdZsz56nV98MCkuJF7hwc47XxwWsUFMXc2xiLpB6Ccgkc3UA4uEDMV_YN_rMR57dubkeBZr9EmAFYuHC1jVNRg_ntfE-04oB5g4cdQ0TqxYeRpql7Zp_oEc96v2pG6mq5UVZFDb6wRuJ_u04LOL240V09x65C_AiO3GWkDBy-jGbLk3uKdbCbMhPfT7KWFLB7kz-5WRdrZAHGryOhLe9uuaBm_EsFQXg1E1IUvuDBJi0an0Ff6ajp0wj0cJVgDZHA7OLKwcKpAKqjv6qEb84YleMq0k-RWYtxs2JNqGr-71yN0qRv4ji6o5ZJLPTCVKSk3w1ZJHyyWG3JIaozvIapg-BcHBqvpr4mkMZcq5rRpyX96w8p0tvPlZRcJs484IYjHnhkDjyFkPGQamtx44HqbcXKzvclnIUq5LQ2y6enCgifBC5A1DBMv0-1_PiIAPs1WF8MrUQvPz9MuihU0OsMgwg5GzS-0nNVaflNlgK91a0o43Vqr_LAPlZd7LViDWXRkKbquiWQt6egDa8f30zzHgIffsTAgu2by9_2zZw0VVdSPDG2WWq73SDn8d50vsTcUgZSQC3DGRL2g-wIFU156hTIFrjHi_Xfym3VUQhJ3BxWSv1fXgOQrAbmoOjtVy6hVJPzs9iBHM2vkFnyF65j2eR2sBnoP2v6v6wICXnikfyRNbK56jrHf01KcnzwSIOIYsdIrpqDA8VFp4ORPTD7Gg_o-YwTp7d_u-qTPVUnb3w7gZFWLlAEftI8hdMNL2APE_pK4Jresf97fHQjGn8IEcr7JEGDCjoOLyi3jKr-E3UEZAjBcUcWiybULmt0YnD4Xe5GM1xecjjWd9YWLFXpg1rjC0-y0_jLxRoXXiuB_lHJ1xaO45_ZPnFd7OxMrx5qHBKad_sTJaSxVJ9pHN38qjCDDz6NYqteQ5gwfZBQsk15pi7eLzpjJ5o19QKB2QYSO1_uMU3oIbUtkGRS66EMgm2ZEcGY75uPYdOfIkAFnpZes6gnzb5Dtwt-qhcpUtmWDoJjQEvMm-B77YDscEqTjIBdst1pllRta2zAAJy2w1epP0u-V40ig5KPGLUCgOjnSgR-cTW0PcLKh33QdFE3vz3VwQC9T5dimri6auoKsG9YKEKwDy7Z7_IvWNfesvLvrHOxa2S9sZmRJwc4V5NbGK2D3wMyqDXXGma52DhwixwEb5Y9KGeu6LBrZm8ABd7NuH9JxM9-e1Dh14XkYmoradnHozO07uJsjhKsn-W0oi6RZsKnAznh-Y-wu5sQplyCOJOHoTc8TYTwdjOcNsZgtYg8ea36CeK9Xhry4wAV0va-xYR8-oo8uEBVBZwBBv_JDbILR9fBkhPxSVVW4o7uEKlgnFUMjUexc-vz224aUdSdww6roKj7y7Uc3ygXLDgL-Wx8Qo0i8Nj4mhHhSLhpN0X7eaie7M5MDJR0S5c4nr6QhzgDy02mqIcJ-4zp1ySipZECPdONff2EaO1vlOdog58Jh4zLQyY5lBTM4vY7jGwMQeyUu5qM_tWIRppCya4jcUPpleQdpZiiY_Vkaq1vnbu4UcbpPOa7iscfoaSIv2HSPaxvRnmdvk1PsvJBIkB0KX_jhyrbVgLY03z5V8uxCR3U9By0grnpziw-UriGeJZVXtXLJK1ICLRc8d3nFIvYhM4iwRj68S6H06-MleX2iCI6gIAJ7Tb0gLhP3tQaROynj4IvyCIeAkU4UywSc04XY63cAexrZZwLGfRM42-l89ECXFDHJmAMxXjM9InzdZzf3Lc_Anaru2F8q3CWGa0oGjj-p8TLWbpkQ9bGtENBbmNy9xOcX77Z6cJafZU_FezcJewmeFsh_99wBwKs9AKkjiVYHQ",
+        "ecdsaP384PublicKey": "BIb5LudzApTHkfXzD-2YRgdJbnRTCpzjHz5qWRrF1X2_YI60byvXBVBa9-9TQ5MuJrksi2hY77j3z-WTSmPN4u-3RXqhldPTESbBDCkFRp02XD9LGCDeX5xKOL9zw3s2Gg"
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-pin-06",
+      "description": "The expected creator key is the creator's fingerprint in uppercase.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": "9519D45EAF7AA0A4089AFDDA4AB6CB6EDA6EBB7AAEE7EC426D77624438AA3D5F",
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid expected creator key: expected a fingerprint of 64 lowercase hex characters or a public key bundle.",
+      "expectedDetails": null
+    },
+    {
+      "id": "V-pin-07",
+      "description": "The expected creator key is a fingerprint one character short.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "expectedCreatorKey": "519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f",
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid expected creator key: expected a fingerprint of 64 lowercase hex characters or a public key bundle.",
+      "expectedDetails": null
+    },
+    {
+      "id": "V-mut-01",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without id.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "id"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-02",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without createdAt.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "createdAt"
+        ]
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-mut-03",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without updatedAt.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "updatedAt"
+        ]
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-mut-04",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without status.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "status"
+        ]
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-mut-05",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without creator.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "creator"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-06",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without creatorSigningKeys.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "creatorSigningKeys"
+        ]
+      },
+      "expectedCode": "SIGNATURE_KEY_MISSING",
+      "expectedMessage": "Capsa has no creator signing keys; its signatures cannot be verified.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-07",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without version.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "version"
+        ]
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-08",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without suite.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "suite"
+        ]
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-09",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without keyCommitment.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "keyCommitment"
+        ]
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keyCommitment must be 64 lowercase hex characters.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-10",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without signatures.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "signatures"
+        ]
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-11",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without keychain.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "keychain"
+        ]
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keychain is not an object.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-12",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without files.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "files"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-13",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without accessControl.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "accessControl"
+        ]
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-mut-14",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without totalSize.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "totalSize"
+        ]
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-mut-15",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without metadata.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "metadata"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-16",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without encryptedSubject.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "encryptedSubject"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-17",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without subjectIV.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "subjectIV"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-18",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without subjectAuthTag.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "subjectAuthTag"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-19",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without encryptedBody.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "encryptedBody"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-20",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without bodyIV.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "bodyIV"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-21",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without bodyAuthTag.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "bodyAuthTag"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-22",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without encryptedStructured.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "encryptedStructured"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-23",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without structuredIV.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "structuredIV"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-24",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without structuredAuthTag.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "structuredAuthTag"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-25",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without keychain.keys.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "keychain",
+          "keys"
+        ]
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: keychain.keys is not an array of at most 100.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-26",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without keychain.digests.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "keychain",
+          "digests"
+        ]
+      },
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-27",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without the fingerprint of its keychain entry.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "keychain",
+          "keys",
+          0,
+          "fingerprint"
+        ]
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a keychain entry has a malformed fingerprint.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-28",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without creatorSigningKeys.encryptionKeysHash.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "creatorSigningKeys",
+          "encryptionKeysHash"
+        ]
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-29",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without the signature of its first signature.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "signatures",
+          0,
+          "signature"
+        ]
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-30",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without the algorithm of its second signature.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "signatures",
+          1,
+          "algorithm"
+        ]
+      },
+      "expectedCode": "INVALID_SIGNATURE_SET",
+      "expectedMessage": "Signatures are invalid: exactly one ML-DSA-87 and one ECDSA-P384-SHA384 signature are required.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-31",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL without the hash of its first file.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "remove": [
+          "files",
+          0,
+          "hash"
+        ]
+      },
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid capsa: a file has a malformed hash.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-32",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL with a creatorKeyBundle member.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "set": [
+          "creatorKeyBundle"
+        ],
+        "value": {
+          "suite": "CAPSARA-PQ1",
+          "mlKem1024PublicKey": "sfLDwbZR_GwLA7qudfvPdAyw1vgwGdcZlwiA63NKtzWm51ScPGs-9kKa4JbMAKiFAuGBYcyWasFutnmkhVYqf8bB6uAxdCIlbbCc7ac7KrpN-appV7mGSYtUhDnNL7vG-7S50gLG8rWQ0cdViPQRFYt--uwuDeuZ43O3i1wL65ZY7mcE8jI6v5bIPYnFJMKZfzc5ACeXK0yxQGIGMmW_vgO4AmmJhuvKKkSkWJgwCyOvm5MuVWjNF3RLD-g2rXIYIGOGz5O5nFjBfKKLK9u9lCbHt-k3q5IvsgaZ2xaZDPRd9YQmmYp_mmQuyHXIIuu1mZE9tFMddDhoJPJnmZWuy3KCv0h9VSYhw4Rpq_MWwZsv3vebRDFAUrQpt0XGnNq2P7s2rXeGTpiuowEIbnpWK6E5LVCcErOy_OZrWrVkTvQW36Y8EcCpX-MehxeoSCE_cXtmYjMWHrtYibgZ6CE34GIBOuDNO0aP9gGROMK7fJBbl4Nzy9ZWMJHDmXBDXHPMF7ySmUfBxGArglyoSiKrIEVgRWKOiHS9H8BJk0OVPZhvfEs_clYC0GMHGaprDBUwiRVUySev_eawMjs1m3aP8fENJOhy84arXBtfyntrqwdRtpzIedUX6kQGtYZkjXAUwLc9uFZE5Lc3wEfOvnwj12R6S0Ium8yFg2NYpiUwiel6sSgf6FQo1PYD4dnP_rs8_bMrT4SKm9iSS5S1uZOIP6OnPipoglAuKpqKYXlNNzhUGMsMehdSPlES55x5ZmJBE0J6JDCkouEbR-uM86urfYkEIYDJjRRC00mkQEghd8R4mKes32QiNIQEHmIJHtaarGXEPWw8Q2BPQUkjDdgv4SLIRTsqvwUSxwBgKVXML_yN0HqGE8mfNhzCM7QfZbXPk9plq5kMHqO7hISIU0CPb9yYhJR2PUFnqyp3q4a3t-KLPeRuLdFwrMA5y5JtSaGN2BnJINk85ZlKabQD_us-e5ulknrOKCpQShWmLvhle5tFz2ga51GirIyRvkh3QPJolhdlV5JUlLE937nITQrGOJxsGFttACpS7tN7kdmY9gHOWiAkY0l4CtpfoeIzPfqNi0iDn0ug9muUhLRJn1y-yautO-dulTKt-sc8eoqIIEyhvbl9UPmVbnvLJoojR1eC4VUsegoaJYq5EZyKPlQuZJZDQ6qjBoYAevN0QpyG_ARJs_NRWBBXnKRObPK6DBC96uGKNLB99daBNulZcghcG7aoHfTJq-p52ubCjbUg70LIu6UbZ0xVlGp3zOFqO7NFjnKwoIKzXuTALoCSfjQborlytpEl4-I8mguhYLg4qvoODCKZ1XWOrUAS6mUuouOMAnElNyN-KyOWpjGLH8g5H6cW-7d64hxJpuqV9OWKiyhb2pk7EbYdh8S55lYfHvd2gyouONSZWjs9sSkSsixOyhVMlpRBhTt4Y5h15OlOtfg0sYdnhJijqFCJAIEmycBA6arJULeP8DyR2zKzHPxog1aDsxwn1eJz0dViGUUP9bFVZOhQHYjJ3IhwGVKMAwNoZ_FWk4IPmwGi99giLoW9B3cPhQIFCKTAy2CZjWBTorChJ2YdjzY2x-hwUnWW4PGp-eShd3qdzdCy5LRS-fwj8ACWT6iXz2QcmeBDGYzNqeBRZwlcFSCnWLeH_KnLdobPq9BKJ4ixsLasmUTLQUw7ooOH57QQXJx1IRSei6RPxnJpI4mKD8h6vumLzBpAb3SmmywatpDM3UfPMvMxdzJ8OSoqpPwUbXE0rtlGC_gInHwWJRpbzpFx89GvPGAVlQpPNrMaWNcsGzNZZZU-pIbEjCa1lxcHUhstZYcu_eBHu5h2LUwSW6QQBUmJ26VTqYe-EZKiePnOwRSOdHmU6cCcoMtNNiZIlGx9j8WVAkmK-PBn7TCbEuafMmiIJKIEKnGnv8k_ZyirIUhWxSusfmINpIZ6uJY4icC_NvAgl_x1_uhXjGBYhhixmvybg4shqiZXrVamZluNZNekbXxAVOZodTCIMDfHeBQNRWFNErcr0HoNixlciEhN8yiGWycSMXJAgubEy6GyT5JlikmnxTY46RY9B_n5qHsdxL_fVA5IX6w",
+          "ecdhP384PublicKey": "BL3S7xTjbd4Uov276vZeNawT1HGVma0SMpL7xnmhAHZteE2Vf1sHiC1xMjn5rAGHa_hqO1tw5YX6b4H8JIjuAInIGjc_Z8A8J5QttYLYwFa8YFAJk5z6RVWYPmU7TlzcqA",
+          "mlDsa87PublicKey": "w5k7ogUaEPJemRhFJ6tiniJu5ddHtgUy2fQKt7lpVgwtvr_ZZhhySFCA_HVIqWotIgAxpIDQhqOslqDsBPFP-u0LsLRC49Qqewd2fVBMfiokONTnnwwZkNgClMm-Ci2eu1ek78kiZNHmCPqMOtw7FEbFgmfjeNIcq7hL2t88i4MMIhG7YYThfO1m_aYvcIcM44jsBGtW6B5lmH1OmhIAzQoYHX-jaD37QkRHGlRj04WvP8Trs-O--VS068xBRPfmJ_URG9SlTP67tie3zL2bvkNPHdIfwt5EtKc7_NF2UTIlyJoLwvmZGLDlafct4UAK4mmzy1FwTzDiNtGKjLhAnjQ1BbvAjV5AnhulSfCAq_Zgr_FtU_ULSft85Mf7GBI8O00AMmVolZiVlmEQNTH1kNojYWNFMtadg806SHgW5PKzxd7BEDdNx7Jul6HvMBnjQ9kHO1vLXvS9hGZUu2NlMIF3oy2qvHijzNFbTk0uNb6hWzbNFhb6Rm1Y0okAcYBbCTonTpEl3oMGAWMO3R13Xh8-QpAIVu8fusC9lN4s1W4RFHPYev2LfvxnVWqvIcUyvu7Jj-78lmVX3-KjjMbhUkqZgagaAxbmF2RCjUX5IXBk2in8kCCt00JSs5FWtb-AmGeMBLIR8PrVdYz1KdmDajZhjFqJ_i3yui-ZFb3_1l4fcoypfNCzAv4q_uCZT4VezYBxSEhB6h8hFnyh-s-oddljW2mSDbVbg-PwEc6CUMzv6u6BH8FQS07HjvcrKtz96d5Kxb-BTACTMVxmrRY2jo-9V11rxhcj4b3DL4Dr0VS77jHTcOpjM-lB3-IKXQ-_BRzj4I9p5r3lOP_yc3JiY8ph6uUQ_Xd7C1gagOIJKyLw6QAmIzdCNin9CygKn9_pWnPaKIQJlFY1zZU_e6btPgaBRhtze5pL14BL7aNygoKFcHFMi1Fy5uHamX8a8qP63lp2B53bL6AshVIAShMTq7ywSZRWeVX7BnVnjbN7kIwzWC6xKGIrKYAQmw_WNjZvGn9UA6mDjzMd6p9qH7CzWBp8bzGJzECt7SGhqRiKffT0pxQdUaTq6cT1aadYUYiRdXd2UzIluf_fFy65iltvWYtNpK4PPTy6kCwyj9Isbdgi0oVIqkoHxfic_jSmKYycR_1Hbya7jkDu5s5D-i-jHUXwQDesSrFZx02Yhk69NqQKlJ1ELt-kxEzxpUNWueNGHh_Yq4bnI-dHAVW9CvxCftszL98xQiml3pGxhSZlvQsv-cuTBQJa-5gzrzqwJkvqTsjgb9eqwobUdJIchpmckquqVZayfwc8PGGciOFwhvboCmN6NLpD5JCuvd6w43rkX-YvTxGiOSZdY5bm4-KT-_dpVG82Kx5sTGub6T2H1OD1OIcbwu-K1Eg18-tEf5ka5BdbiYnGl4DIaOgDy3iZiaphMqCaIkFQNQOd1jA4ym3rUAzxidU81u9017zsc-SSrNOPG7UU4VdXFA28q3uR-phg7oXXAnvKqx7ktuK9oZNSuScyQtNN4oKBFcjM98taxlQvGTBCiSqMYkDU8tO4Mj4h5u92DmZuNWl_EkaV14BNPKHLDUYtrOay1IubOQPWtpnRPNqCBOsjkXpTfqRt41VlPseViWs1BQZZyFXlQMZbi2CBeLwetxKx9PnfD57_Di2mjsaKQKq8KY3yz6KI6G7wiXjIEQFGIFmskk-fQkw7OHVxDuUCerU7Fo5BJcaHHbqfmtHcLzwI-xPhxbNdFJKam6fbi-rrxhQnV13VL3flisyNX3kD6IwcnDCuzTdMNxsZLK3kcxDqPP9bxxnyIDP-IpGpsGIW8ZglNJcoxT1UcQYn35GDBB368AYQC52mcni9O2ScL3pfNn_k1rPDAVkl_uKwN2Ax525FJTrW4gVaB93QZX1LsbiOwUH8P75xPd_Nc2dUvlvLsVAl5l9x_FZpHwMdGk-oz0H1okBeFzKonbl-htX4KFkaHL2rhrPTnhp04YGc9wb1TkafxokGy78o9CBmBUu-y10x43wf7llslPAiQAYXXIkeiZIjFJ4rh1AzPWIkEVeNm8FSudErc7KdT9fZFr1yxWdp7F8j5T3ZykOFZUMOINbpi0gzW8hsjfqPbFOsU3L0iqp5oXfKJwzM43flxwa12n0Plq-rDAW5A1aRbGuoZb-tVEb6gF61Mej4aQdGZ1aLpTifbjFp0YNFFQjdbcgdOug2HAyQhLi6r4kdOFrgpEF7h42O5vdjZ1I7fdqhZMwop9o2nGuKmQlKyrhuMBdq0SWyo3miatUnmVvfaeqIdYgMfKrUi6XNNpLaWwRuqMj9SSRkcNQuJYmLw3LQOoaw-MhSfOHTfuR5sNx7Z6-Fdr6ndl9_uFFbC1Al6sXjxx-nlNGWJdu8pWq0d2IQoiadr8MoCRuYLQsnZ_-6L-3Hz0F6jXC4ORJF8sMe2OTUBkczmCafAWDlGwhdlA8Wfw-Wc2MZBse4gTUfitHqPISv7BHEdk-mmja8lqwUCobREiZIc_WDYLt5RdQIPBIjTwM8Oe6D-FyZvF0Sz3Z68mE52UpOrVjqnjTI7lFPTJoeUJ20_vIMNCmvFZ1p3zDGinjhFNOj7H3LeOxMrzxLhQRPbuKYP5paYvGKr4Z1QX-WCKWTK0GSbVVDgqrq9VAuuJVYx2fA26_UgFGGbxhPwIMkFo4NHqBNGd_XFXApeQo3HefnH6mcM0U5FYKjEz0NddJPnzj7sXzer-gUOF4taEywXoUeHYtXKRME5q6BzjhZmhtL4UBYD4alrZ-Yqcs6PEwlwMkaNyrAFP_TXnuAWNougGXn6s3QGmegQU8pGRBvcE5fYMrWjxoSbShIcdw4cSn-LRvHXA201xE_0kitrwVnb2Zn2I2YXE5QlxeAXXGm86MK-75CLnUAIAoCsVmv9XopzJuTru1JolrtstzpMFuJwi8SpPTj4ZPwEYpAeN2HBvznwIM0iX0Et1WPK1K5eBUj-sjFEuZ7Kko86T92J1hNSxn7C_j17HuKWLV0DuSMklqiG2L5HSbfkZd4-cQWLVYhNxdVlgsn5fINhpqBXlcgDmxkegWXZSMrMXY9ptOxb056mZR27Kf5Fxs9BTdCRO37D1cm8mGb4g7bSq2HZ7M9XCeq_arQ9Li_iKtCy1YMg0YzdG7aXdo3H3GgNGjyifaudj-3PB134RMfzNtHtl5myXkbBrhFDAo52CsyDbB3vUaWCovEKXqhPd_WK8oDliqWXazF2yDIR42k3ZMn5fvqv8DuE5A1H5z7OJaI8u1AKyL6Cw8ra9GDUqaAcQzZSjNwPBYVQvP6Ee8RJMqEIO0qOtFGS5nYNujwyBmV3wU-Iyja3TUvwLJZI4tX7Mfi6yGJJWzrA3rMPookH_qjDC-9BjN80cjBzJ9E9j1fxc7IXb40bsJRNFXQxJewrFQF-_O3y1er9U0X5q4xiN-el2c6zdjFrT7kIsKi",
+          "ecdsaP384PublicKey": "BOhfrEu7-4OG12YxHaOS2ggrsMuRhIEwv6nB8N6fjKhazFf3ETbR5LKUEsEHY8mPzvO_ZqyL4s2nv3J1628HDL3QVLBYrD1jEzbFMYQIFDutDQGLTqJhN0bLEii5PzNHtQ"
+        }
+      },
+      "expectedCode": "INVALID_PUBLIC_KEY",
+      "expectedMessage": "Invalid public key bundle: not a valid CAPSARA-PQ1 key bundle.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-33",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL with a legacy signature member.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "set": [
+          "signature"
+        ],
+        "value": {
+          "algorithm": "RS256"
+        }
+      },
+      "expectedCode": "UNSUPPORTED_SUITE",
+      "expectedMessage": "This capsa uses a version or cryptographic suite that is not supported here. If you are using a Capsara SDK, upgrade to the latest version.",
+      "expectedDetails": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ"
+      }
+    },
+    {
+      "id": "V-mut-34",
+      "description": "The response of capsa-001 for party_Z4ijrA3JTtOClVqPiKzjL with a member no capsa has.",
+      "source": {
+        "file": "capsa.json",
+        "id": "capsa-001",
+        "partyId": "party_Z4ijrA3JTtOClVqPiKzjL"
+      },
+      "mutate": {
+        "set": [
+          "notACapsaMember"
+        ],
+        "value": true
+      },
+      "expectedCode": null,
+      "expected": {
+        "capsaId": "capsa_hzNfaDQYCmOR2tLAHWIQWQ",
+        "suite": "CAPSARA-PQ1",
+        "creator": "party_FO6uGgNhCt7Hma6H05nIX",
+        "creatorKeyFingerprint": "9519d45eaf7aa0a4089afdda4ab6cb6eda6ebb7aaee7ec426d77624438aa3d5f"
+      }
+    },
+    {
+      "id": "V-pin-08",
+      "description": "A malformed expected fingerprint with a capsa whose signature fails (N16): the argument is refused first.",
+      "source": {
+        "file": "negative.json",
+        "id": "N16-sdk"
+      },
+      "expectedCreatorKey": "not-a-fingerprint",
+      "expectedCode": "VALIDATION_ERROR",
+      "expectedMessage": "Invalid expected creator key: expected a fingerprint of 64 lowercase hex characters or a public key bundle.",
+      "expectedDetails": null
+    },
+    {
+      "id": "V-pin-09",
+      "description": "Another party's fingerprint with a capsa whose signature fails (N16): the signature failure is reported.",
+      "source": {
+        "file": "negative.json",
+        "id": "N16-sdk"
+      },
+      "expectedCreatorKey": "ed15e9e8ee7b012e9632f5a34cbf71a5703533f1a94ecd454713ec70182317ff",
+      "expectedCode": "SIGNATURE_VERIFICATION_FAILED",
+      "expectedMessage": "Signature verification failed.",
+      "expectedDetails": {
+        "capsaId": "capsa_d6ZbqYoqxOQFbrNd1dOsWA"
+      }
+    }
+  ]
+}
